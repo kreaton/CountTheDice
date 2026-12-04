@@ -63,6 +63,10 @@ src/CountTheDice/
 - Sounds are generated with the Web Audio API, so there are no audio files. The mute button's setting is saved in the browser's `localStorage`.
 - The star count is kept only for the current session and resets when the page reloads.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
